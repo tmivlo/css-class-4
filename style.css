@@ -1,0 +1,66 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.main-box{
+    width: 600px;
+    height: 600px;
+    margin: auto;
+    border: 2px solid;
+    position: relative;
+}
+.box{
+    width: 100px;
+    height: 100px;
+    position: absolute;
+}
+.box1{
+    background-color: rebeccapurple;
+    top: 0;
+    left: 0;
+}
+.box2{
+    background-color: rgb(99, 18, 18);
+    top: 0;
+    right: 0;
+}
+.box3{
+    background-color: rgba(3, 95, 18, 0.582);
+    left: 0;
+    bottom: 0;
+}
+.box4{
+    background-color: rgb(135, 5, 175);
+    right: 0;
+    bottom: 0;
+}
+.box5{
+    background-color: rgb(248, 142, 207);
+    left: 50%;
+    transform: translateX(-50%);
+}
+.box6{
+    background-color:skyblue;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+}
+.box7{
+    background-color: orangered;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+.box8{
+    background-color: grey;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+}
+.box9{
+    background-color: burlywood;
+    left: 50%;
+    bottom: 0;
+    transform: translateX(-50%);
+}
